@@ -1,0 +1,10 @@
+[project]
+name = "fasthtml-toolish"
+version = "0.1.0"
+description = "fasthtml-toolish"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyjwt>=2.10.1",
+    "python-fasthtml>=0.12.25",
+]
